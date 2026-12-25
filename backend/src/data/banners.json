@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ban_hero_1",
+    "eyebrow": "Festive Edition 2026",
+    "title": "Grace, Gold & Pastel Magic",
+    "subtitle": "Discover handpicked Indian bangles, kundan jewellery, velvet cosmetics, hair accessories & boutique gifts made for every celebration.",
+    "ctaText": "Explore Collection",
+    "ctaLink": "/shop",
+    "image": "/images/hero-festive.jpg",
+    "placement": "hero",
+    "discountLabel": "Up to 25% Off Festive Sets",
+    "isActive": true,
+    "displayOrder": 1,
+    "createdAt": "2026-12-10T09:00:00.000Z",
+    "updatedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "ban_hero_2",
+    "eyebrow": "Bridal & Wedding Edit",
+    "title": "Timeless Bangles & Jhumkas",
+    "subtitle": "Elevate your ethnic wardrobe with silk-thread stacks, pearl-fringed chandbalis, and heirloom-inspired gold plating.",
+    "ctaText": "Shop Bangles",
+    "ctaLink": "/shop?category=Bangles",
+    "image": "/images/hero-bangles.jpg",
+    "placement": "hero",
+    "discountLabel": "Flat 20% Off Combos",
+    "isActive": true,
+    "displayOrder": 2,
+    "createdAt": "2026-12-11T09:00:00.000Z",
+    "updatedAt": "2026-12-11T09:00:00.000Z"
+  },
+  {
+    "id": "ban_offer_1",
+    "eyebrow": "Special Boutique Offer",
+    "title": "Build Your Festive Gift Hamper",
+    "subtitle": "Bundle any 3+ accessories, fragrances or bangles and get complimentary pastel ribbon gift wrapping plus 15% savings on WhatsApp orders.",
+    "ctaText": "Shop Gift Items",
+    "ctaLink": "/shop?category=Gift+Items",
+    "image": "/images/gifts-1.jpg",
+    "placement": "offer",
+    "discountLabel": "Save 15% + Free Gift Wrap",
+    "isActive": true,
+    "displayOrder": 1,
+    "createdAt": "2026-12-12T09:00:00.000Z",
+    "updatedAt": "2026-12-12T09:00:00.000Z"
+  },
+  {
+    "id": "ban_offer_2",
+    "eyebrow": "New Season Drop",
+    "title": "Pearl Hair & Potli Trio",
+    "subtitle": "Pair our blush zari velvet potli with pearl claw clips and satin headbands for effortlessly chic wedding guest styling.",
+    "ctaText": "View New Arrivals",
+    "ctaLink": "/shop?newArrival=true",
+    "image": "/images/hair-2.jpg",
+    "placement": "offer",
+    "discountLabel": "Limited Boutique Stock",
+    "isActive": true,
+    "displayOrder": 2,
+    "createdAt": "2026-12-13T09:00:00.000Z",
+    "updatedAt": "2026-12-13T09:00:00.000Z"
+  }
+]

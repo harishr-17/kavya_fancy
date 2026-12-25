@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cat_bangles",
+    "name": "Bangles",
+    "slug": "bangles",
+    "description": "Silk thread, bridal chooda, kundan & glass bangles crafted for every festive moment.",
+    "image": "/images/bangles-1.jpg",
+    "accentColor": "#F9D5DE",
+    "displayOrder": 1,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat_earrings",
+    "name": "Earrings",
+    "slug": "earrings",
+    "description": "Ornate gold jhumkas, meenakari chandbalis & pearl drops to frame your glow.",
+    "image": "/images/earrings-1.jpg",
+    "accentColor": "#F2E2B8",
+    "displayOrder": 2,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat_jewellery",
+    "name": "Jewellery",
+    "slug": "jewellery",
+    "description": "Statement kundan chokers, pearl strands & bridal sets with heirloom charm.",
+    "image": "/images/jewellery-1.jpg",
+    "accentColor": "#F9EFE6",
+    "displayOrder": 3,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat_cosmetics",
+    "name": "Cosmetics",
+    "slug": "cosmetics",
+    "description": "Velvet blush compacts, dewy lip tints, fragrances & everyday beauty essentials.",
+    "image": "/images/cosmetics-1.jpg",
+    "accentColor": "#FDECEF",
+    "displayOrder": 4,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat_hair",
+    "name": "Hair Accessories",
+    "slug": "hair-accessories",
+    "description": "Pearl claw clips, satin scrunchies, embroidered headbands & bridal pins.",
+    "image": "/images/hair-1.jpg",
+    "accentColor": "#FAF3E0",
+    "displayOrder": 5,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat_toys",
+    "name": "Toys",
+    "slug": "toys",
+    "description": "Cuddly pastel plushies, keepsake wooden toys & joyful gift picks for little ones.",
+    "image": "/images/toys-1.jpg",
+    "accentColor": "#F0DFD1",
+    "displayOrder": 6,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat_gifts",
+    "name": "Gift Items",
+    "slug": "gift-items",
+    "description": "Curated festive hampers, scented keepsakes & ribbon-wrapped gifting treasures.",
+    "image": "/images/gifts-1.jpg",
+    "accentColor": "#F9D5DE",
+    "displayOrder": 7,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "cat_other",
+    "name": "Other Fancy Items",
+    "slug": "other-fancy-items",
+    "description": "Zari velvet potlis, clutches, decorative pouches & charming boutique finds.",
+    "image": "/images/other-1.jpg",
+    "accentColor": "#F2E2B8",
+    "displayOrder": 8,
+    "isActive": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  }
+]
